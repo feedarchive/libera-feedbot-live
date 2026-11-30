@@ -1,0 +1,8 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS Glue Data Catalog now supports built-in lineage for data and AI assets,https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/,
+AWS:WhatsNew,"Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results",https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/,
+AWS:WhatsNew,Amazon S3 Files now supports mounting from agents outside your VPC,https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/,
+AWS:WhatsNew,Amazon CloudWatch now supports profiles (preview),https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-profiles-preview/,
+AWS:WhatsNew,AWS announces the Multicloud Placement Advisor,https://aws.amazon.com/about-aws/whats-new/2026/11/multicloud-placement-advisor/,
+AWS:WhatsNew,Announcing Amazon EC2 High Memory U8inh instances,https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ec2-high-memory-u8inh-instances/,
+AWS:WhatsNew,Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog,https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/,
