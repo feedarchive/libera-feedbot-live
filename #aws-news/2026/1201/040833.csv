@@ -1,0 +1,7 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,"Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision",https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes,
+AWS:WhatsNew,Amazon EBS now supports multi-Availability Zone volumes,https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes,
+AWS:WhatsNew,AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes,https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/,
+AWS:WhatsNew,Reintroducing AWS Amplify for web apps that go live in under a minute,https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/,
+AWS:WhatsNew,Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs,https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/,
+AWS:WhatsNew,AWS Transform now supports EBS Adaptive Volumes,https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/,
