@@ -1,0 +1,13 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS Ops Agent code change risk analysis is now generally available,https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/,
+AWS:WhatsNew,Announcing database branching for Amazon Aurora PostgreSQL (Preview),https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/,
+AWS:WhatsNew,"Simplify your network operations with AWS Ops Agent for networking, now available in preview",https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/,
+AWS:WhatsNew,AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/,
+AWS:WhatsNew,AWS Ops Agent integrates with Well-Architected optimization,https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/,
+AWS:WhatsNew,AWS Ops Agent adds constellations for cross-team incident response,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/,
+AWS:WhatsNew,Announcing database cluster groups for Amazon Aurora MySQL (Preview),https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/,
+AWS:WhatsNew,"AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture",https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/,
+AWS:WhatsNew,AWS Ops Agent adds directed mitigation plans to speed up incident response,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/,
+AWS:WhatsNew,Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview),https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/,
+AWS:WhatsNew,Aurora PostgreSQL now supports integration with Amazon S3 Tables (Preview),https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/,
+AWS:WhatsNew,AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers,https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/,
