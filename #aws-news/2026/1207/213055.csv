@@ -1,0 +1,5 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,"AWS Direct Connect announces new location near Columbus, Ohio",https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-edged-columbus/,
+AWS:WhatsNew,AWS HealthOmics now supports up to 60K run parameters,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-run-parameters-by-reference/,
+AWS:WhatsNew,AWS HealthOmics now supports runtime Nextflow configuration,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-runtime-nextflow-configuration/,
+AWS:WhatsNew,AWS HealthOmics introduces custom S3 prefixes for run outputs,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-custom-output-prefixes/,
