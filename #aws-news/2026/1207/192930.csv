@@ -1,0 +1,5 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Introducing the new Amazon Bedrock console,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/,
+AWS:WhatsNew,Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint,https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/,
+AWS:WhatsNew,Amazon Connect Customer now supports multilingual conversational analytics,https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/,
+AWS:WhatsNew,Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences,https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/,
