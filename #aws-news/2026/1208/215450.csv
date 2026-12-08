@@ -1,0 +1,8 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon Connect Customer supports information extraction for customer emails,https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/,
+AWS:WhatsNew,Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/,
+AWS:WhatsNew,Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/,
+AWS:WhatsNew,AWS Organizations introduces one-time passcode verification for accepting account invitations,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/,
+AWS:WhatsNew,AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API,https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/,
+AWS:WhatsNew,Amazon S3 Tables now support CloudWatch metrics for table replication,https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/,
+AWS:WhatsNew,AWS HealthOmics now supports flexible accelerator selection,https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/,
