@@ -1,0 +1,3 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon MSK Express brokers now support Apache Kafka DeleteRecords API,https://aws.amazon.com/about-aws/whats-new/2026/12/msk-express-deleterecords-api/,
+AWS:WhatsNew,Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan,https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/,
