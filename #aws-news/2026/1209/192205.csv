@@ -1,0 +1,4 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon Redshift simplifies federated permissions setup across multiple warehouses,https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse,
+AWS:WhatsNew,AWS Transform now validates modernized .NET applications (Preview),https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation,
+AWS:WhatsNew,AWS Direct Connect announces maintenance signaling BGP communities,https://aws.amazon.com/about-aws/whats-new/2026/12/direct-connect-maintenance-bgp/,
