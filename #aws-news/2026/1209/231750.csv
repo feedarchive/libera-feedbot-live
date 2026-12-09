@@ -1,0 +1,3 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/,
+AWS:WhatsNew,Amazon RDS for SQL Server supports BYOM major version upgrade and Developer Edition snapshot restore,https://aws.amazon.com/about-aws/whats-new/2026/11/rds-sql-server-byom-and-developer-edition-enhancements/,
