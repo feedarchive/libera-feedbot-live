@@ -1,0 +1,4 @@
+feed,title,long_url,short_url
+ArXiv,PurePy: A Functional Subset of Python for Scientific Computing,https://arxiv.org/abs/2612.11764,
+ArXiv,Parameter Recovery of Parallel-Residual Transformers under Finite Precision: Attack on Pythia-14M,https://arxiv.org/abs/2612.13092,
+ArXiv,HyperWeave: A Python-to-FPGA Framework for Composing Hyperdimensional Computing Applications,https://arxiv.org/abs/2612.13618,
