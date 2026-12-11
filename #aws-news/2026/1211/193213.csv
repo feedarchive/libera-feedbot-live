@@ -1,0 +1,3 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon S3 Vectors now supports server access logging,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/,
+AWS:WhatsNew,AWS Network Load Balancer now supports QUIC Connection ID Encryption,https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/,
