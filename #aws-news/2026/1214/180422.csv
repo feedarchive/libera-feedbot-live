@@ -1,0 +1,2 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data,https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/,
