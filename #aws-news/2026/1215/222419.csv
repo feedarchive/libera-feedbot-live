@@ -1,0 +1,5 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon Connect Customer now supports automated evaluations in two new AWS Regions,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/,
+AWS:WhatsNew,"AWS Direct Connect announces new location near Santiago, Chile",https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/,
+AWS:WhatsNew,Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference,https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/,
+AWS:WhatsNew,Amazon EKS Auto Mode now supports custom CoreDNS configuration,https://aws.amazon.com/about-aws/whats-new/2026/12/eks-auto-mode-custom-coredns/,
