@@ -1,0 +1,11 @@
+feed,title,long_url,short_url
+j:JMLR,Two-Channel Robust Kalman Temporal-Difference Learning under Drift and Contamination,http://jmlr.org/papers/v27/26-2195.html,
+j:JMLR,When PINNs Go Wrong: Pseudo-Time Stepping Against Spurious Solutions,http://jmlr.org/papers/v27/26-1486.html,
+j:JMLR,A Bias-Correction Decentralized Stochastic Gradient Algorithm with Momentum Acceleration,http://jmlr.org/papers/v27/26-0243.html,
+j:JMLR,Multiple-surrogate-assisted distributed Poisson subsampling under measurement constraints,http://jmlr.org/papers/v27/26-0195.html,
+j:JMLR,An Error Analysis of Implicit Score Matching-based Diffusion Models,http://jmlr.org/papers/v27/25-2159.html,
+j:JMLR,Concentration inequalities for leave-one-out cross-validation,http://jmlr.org/papers/v27/25-2106.html,
+j:JMLR,Dual Filter: A Transformer-like Inference Architecture for Hidden Markov Models,http://jmlr.org/papers/v27/25-1125.html,
+j:JMLR,Almost Sure Convergence Rates and Concentration of Stochastic Approximation and Reinforcement Learning with Markovian Noise,http://jmlr.org/papers/v27/24-2075.html,
+j:JMLR,Efficient Last-Iterate Convergence in Regret Minimization via Adaptive Reward Transformation,http://jmlr.org/papers/v27/24-2008.html,
+j:JMLR,Test-Time Augmentation Meets Variational Bayes,http://jmlr.org/papers/v27/24-1603.html,
