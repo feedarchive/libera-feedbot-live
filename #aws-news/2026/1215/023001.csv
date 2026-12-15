@@ -1,0 +1,6 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,"Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/,
+AWS:WhatsNew,"Amazon MSK Express brokers, including data delivery to streaming tables for Apache Iceberg, are now available in the AWS European Sovereign Cloud (Germany) region",https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-express-streaming-tables-for-apache-iceberg-additional-regions,
+AWS:WhatsNew,AWS Network Firewall adds logical operators for container attribute filters,https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/,
+AWS:WhatsNew,Amazon S3 Express One Zone is now available in 6 additional AWS Regions,https://aws.amazon.com/about-aws/whats-new/2026/12/s3-express-one-zone-6-additional-regions/,
+AWS:WhatsNew,Amazon Aurora DSQL now supports multi-Region clusters in three additional regions,https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-three-regions/,
