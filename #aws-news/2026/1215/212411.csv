@@ -1,0 +1,5 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS Private CA now supports synchronous issuance and higher request rates,https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/,
+AWS:WhatsNew,Amazon Connect Customer now provides APIs to manage agent time-off requests and balances,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/,
+AWS:WhatsNew,Amazon OpenSearch Service multi-region failover expands to the AWS GovCloud (US) Regions,https://aws.amazon.com/about-aws/whats-new/2026/12/opensearch-multi-region-failover-us/,
+AWS:WhatsNew,Amazon EKS now publishes cluster lifecycle events to Amazon EventBridge,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-eks-event-notifications-eventbridge/,
