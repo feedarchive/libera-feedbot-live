@@ -1,0 +1,3 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon SES Mail Manager now logs SMTP relay rejections,https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/,
+AWS:WhatsNew,Amazon FSx for Lustre improves observability of automatic export and import with new Amazon CloudWatch metrics,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-lustre-cloudwatch-metrics/,
