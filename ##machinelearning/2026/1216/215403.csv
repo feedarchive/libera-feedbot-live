@@ -1,0 +1,2 @@
+feed,title,long_url,short_url
+PyTorch,Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names,https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/,
