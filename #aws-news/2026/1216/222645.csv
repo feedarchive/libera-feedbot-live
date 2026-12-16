@@ -1,0 +1,2 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/,
