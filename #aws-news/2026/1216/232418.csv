@@ -1,0 +1,4 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon Aurora DSQL now supports savepoints,https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/,
+AWS:WhatsNew,Amazon ElastiCache now supports Valkey 9.2,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/,
+AWS:WhatsNew,"Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput",https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/,
