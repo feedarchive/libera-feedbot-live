@@ -1,0 +1,4 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/,
+AWS:WhatsNew,"Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context",https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/,
+AWS:WhatsNew,Amazon Aurora DSQL now supports multi-Region clusters in two additional regions,https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-expands-to-two-regions/,
