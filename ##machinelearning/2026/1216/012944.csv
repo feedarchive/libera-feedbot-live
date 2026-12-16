@@ -1,0 +1,3 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/,
+AWS:WhatsNew,Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference,https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/,
