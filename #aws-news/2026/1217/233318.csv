@@ -1,0 +1,6 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS CloudFormation introduces stack alias to simplify stack renaming,https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/,
+AWS:WhatsNew,Amazon CloudWatch now supports AWS Config configuration items,https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/,
+AWS:WhatsNew,Amazon S3 server access logs now support field selection through Amazon CloudWatch,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch,
+AWS:WhatsNew,"Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region",https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/,
+AWS:WhatsNew,Amazon MSK Replicator is now available in AWS European Sovereign Cloud (Germany) region,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-msk-replicator-additional-aws-region-european-sovereign-cloud,
