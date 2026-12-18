@@ -1,0 +1,3 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS Lambda durable functions now supports stopping executions in bulk,https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/,
+AWS:WhatsNew,Amazon SES now supports automatic domain verification with Domain Connect,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/,
