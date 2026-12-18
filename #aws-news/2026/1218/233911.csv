@@ -1,0 +1,7 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/,
+AWS:WhatsNew,Amazon Aurora DSQL now supports three-active multi-Region cluster peering,https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/,
+AWS:WhatsNew,Amazon Aurora DSQL now supports PostgreSQL triggers,https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/,
+AWS:WhatsNew,Amazon RDS for Db2 now supports major version upgrades to Db2 12.1,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade,
+AWS:WhatsNew,Amazon VPC IPAM policies now support Network Load Balancers,https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/,
+AWS:WhatsNew,AWS Interconnect - last mile launches partner discovery service,https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/,
