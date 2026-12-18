@@ -1,0 +1,5 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster,https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/,
+AWS:WhatsNew,Amazon Connect expands Answering Machine Detection to all outbound calls,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/,
+AWS:WhatsNew,Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM,https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/,
+AWS:WhatsNew,Amazon SageMaker Flexible Training Plans now support training and inference on same capacity,https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/,
