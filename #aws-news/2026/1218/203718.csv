@@ -1,0 +1,3 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/,
+AWS:WhatsNew,SageMaker AI Inference Recommendations adds numeric performance targets,https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/,
