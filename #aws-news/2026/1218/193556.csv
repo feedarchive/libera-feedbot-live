@@ -1,0 +1,4 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon EC2 G7 instances now available in additional Regions,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/,
+AWS:WhatsNew,Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/,
+AWS:WhatsNew,AWS WAF introduces granular IP category labels for anonymization sources,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/,
