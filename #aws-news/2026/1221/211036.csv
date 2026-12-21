@@ -1,0 +1,4 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US),https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/,
+AWS:WhatsNew,AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway,https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/,
+AWS:WhatsNew,Amazon SQS now supports up to 100 message attributes,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/,
