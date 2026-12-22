@@ -1,0 +1,4 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,Amazon S3 Files is now available in the AWS European Sovereign Cloud,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/,
+AWS:WhatsNew,"Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202",https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/,
+AWS:WhatsNew,Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/,
