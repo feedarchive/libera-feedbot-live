@@ -1,0 +1,3 @@
+feed,title,long_url,short_url
+AWS:WhatsNew,AWS Account Management now supports self-service account reopening,https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/,
+AWS:WhatsNew,Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions,https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/,
