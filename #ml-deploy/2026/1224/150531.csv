@@ -1,0 +1,13 @@
+feed,title,long_url,short_url
+ArXiv,Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding,https://arxiv.org/abs/2612.38014,
+ArXiv,A two-stage MCTS framework for multi-vibrator routing and activation-time scheduling under TD rule constraints,https://arxiv.org/abs/2612.38432,
+ArXiv,"Profiling Batch-1 Serving for a Frozen 552B Sparse MoE: Bandwidth Walls, Routed-Expert Orthogonality, and Geometry-Aware Approximations",https://arxiv.org/abs/2612.38926,
+ArXiv,FlashAdapter-KV: Post-Training Cross-Layer Latent Indexing for SSD-Based Sparse Attention Serving,https://arxiv.org/abs/2612.39343,
+ArXiv,Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan,https://arxiv.org/abs/2612.37969,
+ArXiv,Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows,https://arxiv.org/abs/2612.38231,
+ArXiv,Deploying Tensor Network classifiers on IBM quantum computers,https://arxiv.org/abs/2612.38735,
+ArXiv,Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving,https://arxiv.org/abs/2612.38927,
+ArXiv,"Production Debiasing of Open Multilingual MoE Models: Same-Base Distillation, Orthogonal Merging, and Safety Recovery",https://arxiv.org/abs/2612.39059,
+ArXiv,Characterizing and Optimizing LLM Serving on Chiplet GPUs,https://arxiv.org/abs/2612.39729,
+ArXiv,Adding Tasks to Distilled LLM Workflows,https://arxiv.org/abs/2611.19299,
+ArXiv,FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation,https://arxiv.org/abs/2612.26436,
