@@ -1,0 +1,5 @@
+feed,title,long_url,short_url
+Nvidia:Research,"Zone of Proximal Policy Optimization: Teacher in Prompts, Not Gradients",https://research.nvidia.com/publication/2027-06_zone-proximal-policy-optimization-teacher-prompts-not-gradients,
+Nvidia:Research,Mid-Harness: Scaling Actions Between Model and Harness for Terminal Agents,https://research.nvidia.com/publication/2027-04_mid-harness-scaling-actions-between-model-and-harness-terminal-agents,
+Nvidia:Research,EdgeWise: Bringing Long-Horizon Agents to the Edge via Selective Cloud Delegation,https://research.nvidia.com/publication/2027-04_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation,
+Nvidia:Research,When Do We Need On-Policy Distillation? Distilling on Offline Student Rollouts Is Often Better,https://research.nvidia.com/publication/2027-04_when-do-we-need-policy-distillation-distilling-offline-student-rollouts-often,
