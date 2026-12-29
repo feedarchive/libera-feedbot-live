@@ -1,0 +1,2 @@
+feed,title,long_url,short_url
+PyTorch,From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs,https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/,
